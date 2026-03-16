@@ -1,8 +1,13 @@
+body{
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+}
 .nav-container{
     display: flex;
     justify-content:space-between;
     align-items: center;
-    padding: 20px;
+    padding: 2px 20px;
 }
 
 .nav-container .logo{
@@ -17,4 +22,14 @@
     text-decoration: none;
     color: black;
     font-weight: bold;
+}
+
+.logo-image{
+    background-color: brown;
+    border-radius: 30%;
+}
+
+.logo-image img{
+    width: 100px;
+    height: 100px;
 }
