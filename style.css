@@ -1,35 +1,68 @@
-body{
+body {
     font-family: 'Roboto', sans-serif;
     margin: 0;
     padding: 0;
+    background-color: #FFF8E1;
+    color: #1B1B1B;
 }
-.nav-container{
+
+
+nav {
+    background-color:  #FFF8E1;;
+}
+
+.nav-container {
     display: flex;
-    justify-content:space-between;
+    justify-content: space-between;
     align-items: center;
-    padding: 2px 20px;
+    padding: 5px 80px;
 }
 
-.nav-container .logo{
+.nav-container .logo-image img {
+    height: 70px;
+    width: auto;
+}
+.nav-container .nav-links {
+    display: flex;
+    gap: 70px;
 }
 
-.nav-container .nav-links{
+.nav-container .nav-links a {
+    text-decoration: none;
+    color: black;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.nav-container .nav-links a:hover {
+    color: #FFF8E1;
+}
+
+.buttons {
     display: flex;
     gap: 20px;
 }
 
-.nav-container .nav-links a{
+.btn {
+    background: linear-gradient(135deg, #f6e27a, #d4af37, #b8962e);
+    color: #1B1B1B;
+    padding: 10px 20px;
+    border-radius: 20px;
     text-decoration: none;
-    color: black;
     font-weight: bold;
+    border: none;
+    outline: none;
+    box-shadow: none;
+    font-size: 16px;
+    transition: all 0.2s ease;
 }
 
-.logo-image{
-    background-color: brown;
-    border-radius: 30%;
+.btn:hover {
+    filter: brightness(1.15);
 }
 
-.logo-image img{
-    width: 100px;
-    height: 100px;
+
+.nav-container .nav-links a {
+    font-size: 16px;
+    font-weight: bold;
 }
